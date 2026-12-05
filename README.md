@@ -17,6 +17,10 @@
 
 I'm a DevOps expert who likes removing manual work: infrastructure as code, CI/CD pipelines, containers and orchestration, and the glue scripts that tie it all together. Outside of work, the same itch for automation shows up in home automation, 3D printing and bikes.
 
+## 🌱 Current projects
+
+Working on various open-source DevOps tools and scripts.
+
 ## 🛠️ Toolbox
 
 **Cloud & infrastructure**
@@ -82,7 +86,7 @@ More on my [repositories tab](https://github.com/gombosh?tab=repositories).
 
 ## 🧰 Off the keyboard
 
-- 🖨️ **3D printing** — I'm a maker, and I design and print most of what I need.
+- 🖨️ **3D printing** — I'm a maker and an expert in 3D printing.
 - 🏠 **Home automation** — if it can be scripted, it will be.
 - 🚲 **Bicycles** — I ride them, and I'm a bicycle mechanic who fixes them too.
 
