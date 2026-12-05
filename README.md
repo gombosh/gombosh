@@ -30,7 +30,6 @@ Working on various open-source DevOps tools and scripts.
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Salt](https://img.shields.io/badge/SaltStack-57BCAD?style=for-the-badge&logo=saltproject&logoColor=white)
 
 **Languages & tooling**
 
@@ -39,27 +38,22 @@ Working on various open-source DevOps tools and scripts.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## 🚀 Featured projects
+## 🧩 Things I've built
+
+- 🎮 **[games.gombosh.com](https://games.gombosh.com)** — picture-based games for kids, in Hebrew. ([source](https://github.com/gombosh/picture-math-game))
+- 🦁 **[games.didactics.co.il](https://games.didactics.co.il)** — a Hebrew learning-games portal, including *Nature Guardians* ("שומרי הטבע"), an interactive educational game for kids with a sorting game, drag-and-drop puzzle, action level and a quiz, all in plain HTML/CSS/JS with no dependencies. ([source](https://github.com/gombosh/antigravity_game_1))
+- 🌐 **[didactics.co.il](https://didactics.co.il)** — a static website for a remedial-teaching and didactic-assessment practice, rebuilt from Wix. ([source](https://github.com/gombosh/didactics_website))
+- 🤖 **[mcp_servers](https://github.com/gombosh/mcp_servers)** — a collection of Python [MCP](https://modelcontextprotocol.io) servers built with `fastmcp` and `uv`.
+- ⌨️ **Editor setup** — [dotvim](https://github.com/gombosh/dotvim) and [nvim-config](https://github.com/gombosh/nvim-config).
+
+## 🚀 Featured repos
 
 <table>
   <tr>
     <td width="50%">
       <a href="https://github.com/gombosh/mcp_servers">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=mcp_servers&theme=default&hide_border=true" alt="mcp_servers" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/gombosh/salt">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=salt&theme=default&hide_border=true" alt="salt" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/gombosh/dotvim">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=dotvim&theme=default&hide_border=true" alt="dotvim" />
       </a>
     </td>
     <td width="50%">
@@ -70,13 +64,13 @@ Working on various open-source DevOps tools and scripts.
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/gombosh/didactics_website">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=didactics_website&theme=default&hide_border=true" alt="didactics_website" />
+      <a href="https://github.com/gombosh/antigravity_game_1">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=antigravity_game_1&theme=default&hide_border=true" alt="antigravity_game_1" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/gombosh/antigravity_game_1">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=antigravity_game_1&theme=default&hide_border=true" alt="antigravity_game_1" />
+      <a href="https://github.com/gombosh/didactics_website">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gombosh&repo=didactics_website&theme=default&hide_border=true" alt="didactics_website" />
       </a>
     </td>
   </tr>
